@@ -29,3 +29,7 @@ Issues and pull requests are welcome. `CLAUDE.md` describes the architecture, th
 ## License
 
 Licensed under either of [Apache License, Version 2.0](LICENSE-APACHE) or [MIT license](LICENSE-MIT), at your option.
+
+## Made by
+
+Fourchette is built by [ET Technology Consulting](https://www.et-technology-consulting.com/en), an AI and software consultancy for SMEs in Haute-Savoie and around Geneva. More about the app on its [Fourchette page](https://www.et-technology-consulting.com/en/tools/fourchette).
